@@ -447,8 +447,8 @@ export default function CV() {
           <div className="space-y-6 text-muted-foreground leading-relaxed">
             <div>
               <h3 className="font-bold text-lg text-foreground mb-2">2026–2027</h3>
-              <p><span className="italic text-foreground">Conferences and invited seminars (inc. scheduled): </span>UBC Finance Conference, EFA, UC Berkeley Law School, USC, University of Maryland, NHH, BI Norwegian Business School (Oslo), Barcelona Conference, AFA 2027, University of Kentucky, Ivey Business School, Caltech, UCSD Conference, ESADE Conference, Carnegie Mellon University (Accounting), Drexel University, Helsinki Finance Seminar (Aalto/Hanken)</p>
-              <p className="mt-2"><span className="italic text-foreground">Discussions/keynotes (inc. scheduled): </span>AFA 2027, AEA 2027, Utah Winter Finance Conference 2027, HEC Paris Entrepreneurship Workshop</p>
+              <p><span className="italic text-foreground">Conferences and invited seminars (inc. scheduled): </span>UBC Finance Conference, EFA, UC Berkeley Law School, USC, University of Maryland, NHH, BI Norwegian Business School (Oslo), Caltech, AFA 2027, UCSD Conference, University of Kentucky, ESADE Conference, Carnegie Mellon University (Accounting), Ivey Business School, Drexel University, Helsinki Finance Seminar (Aalto/Hanken)</p>
+              <p className="mt-2"><span className="italic text-foreground">Discussions/keynotes (inc. scheduled): </span>HEC Paris Entrepreneurship Workshop, AEA 2027, AFA 2027, Utah Winter Finance Conference 2027</p>
             </div>
             <div>
               <h3 className="font-bold text-lg text-foreground mb-2">2025–2026</h3>
