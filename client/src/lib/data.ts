@@ -391,6 +391,14 @@ export const projects: Project[] = [
 
 export const press: PressItem[] = [
   {
+    id: "n36",
+    outlet: "New York Times",
+    title: "Quoted in the New York Times on Eric Trump's new venture fund, Perigon",
+    date: "December 4, 2026",
+    url: "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
+    description: "Commented on the value of venture capital deal flow."
+  },
+  {
     id: "n35",
     outlet: "Wall Street Journal",
     title: "Quoted in the Wall Street Journal on Anthropic's IPO and what it means for venture capital",
