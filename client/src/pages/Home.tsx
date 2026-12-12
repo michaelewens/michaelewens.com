@@ -6,6 +6,7 @@ import { ArrowRight, MoveRight, ExternalLink } from "lucide-react";
 import { Link } from "wouter";
 import headshot from "@assets/optimized/michael_ewens_headshot.webp?rw=160,320,480&responsive";
 import ResponsiveImage from "@/components/ResponsiveImage";
+import BookPanel from "@/components/BookPanel";
 
 import wefiImage from "@assets/optimized/wefi.webp?rw=400,704,1024&responsive";
 import phdWorkshopImage from "@assets/optimized/academic_workshop_abstract.webp?rw=400,704,1024&responsive";
@@ -113,6 +114,9 @@ export default function Home() {
         <div className="absolute top-0 right-0 w-1/2 h-full bg-secondary/20 -skew-x-12 -z-0 translate-x-1/4" />
         <div className="absolute bottom-0 left-0 w-1/3 h-1/2 bg-primary/5 rounded-full blur-3xl -z-0 translate-y-1/4 -translate-x-1/4" />
       </section>
+
+      {/* New book */}
+      <BookPanel />
 
       {/* Latest Updates */}
       <section className="border-b border-border bg-secondary/30 py-4">

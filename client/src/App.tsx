@@ -34,6 +34,8 @@ function Router({ ssrPath }: { ssrPath?: string }) {
       <ScrollToTop />
       <HeadSync />
       <Navigation />
+      {/* Matches the book banner's height inside the fixed header. */}
+      <div aria-hidden="true" className="h-9" />
       <Switch>
         <Route path="/" component={Home} />
         <Route path="/about" component={About} />

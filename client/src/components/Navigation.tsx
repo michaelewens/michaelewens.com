@@ -3,6 +3,7 @@ import { Search, Menu, X, FileText, Code, GraduationCap, Mail, User, Lightbulb }
 import { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { Input } from "@/components/ui/input";
+import BookBanner from "@/components/BookBanner";
 
 export default function Navigation() {
   const [location, setLocation] = useLocation();
@@ -49,11 +50,15 @@ export default function Navigation() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b",
         isScrolled
-          ? "bg-background/95 backdrop-blur-md border-border py-4" 
-          : "bg-background border-transparent py-6"
+          ? "bg-background/95 backdrop-blur-md border-border"
+          : "bg-background border-transparent"
       )}
     >
-      <div className="container mx-auto px-6 flex items-center justify-between">
+      <BookBanner />
+      <div className={cn(
+        "container mx-auto px-6 flex items-center justify-between transition-all duration-300",
+        isScrolled ? "py-4" : "py-6"
+      )}>
         {/* Brand */}
         <Link
           href="/"
