@@ -249,6 +249,16 @@ export default function CV() {
           </div>
         </div>
 
+        {/* Books */}
+        <div className="border-t border-border pt-10 mb-10">
+          <h2 className="font-heading text-3xl font-bold mb-6 flex items-center gap-3">
+            <BookOpen className="h-6 w-6 text-primary" /> Books
+          </h2>
+          <div className="space-y-4">
+            <p className="text-muted-foreground leading-relaxed"><span className="italic">Opening Private Markets: Alternative Assets and the Individual Investor</span>, Wiley, 2027 (forthcoming).</p>
+          </div>
+        </div>
+
         {/* Working Papers */}
         <div className="border-t border-border pt-10 mb-10">
           <h2 className="font-heading text-3xl font-bold mb-6 flex items-center gap-3">
@@ -447,7 +457,7 @@ export default function CV() {
           <div className="space-y-6 text-muted-foreground leading-relaxed">
             <div>
               <h3 className="font-bold text-lg text-foreground mb-2">2026–2027</h3>
-              <p><span className="italic text-foreground">Conferences and invited seminars (inc. scheduled): </span>UBC Finance Conference, EFA, UC Berkeley Law School, USC, University of Maryland, NHH, BI Norwegian Business School (Oslo), Caltech, AFA 2027, UCSD Conference, University of Kentucky, ESADE Conference, Carnegie Mellon University (Accounting), Ivey Business School, Drexel University, Helsinki Finance Seminar (Aalto/Hanken), Baruch College</p>
+              <p><span className="italic text-foreground">Conferences and invited seminars (inc. scheduled): </span>UBC Finance Conference, EFA, UC Berkeley Law School, USC, University of Maryland, NHH, BI Norwegian Business School (Oslo), Caltech, AFA 2027, KKC/CFA Institute Conference (UCSD), University of Kentucky, ESADE Conference, Carnegie Mellon University (Accounting), Ivey Business School, Drexel University, Helsinki Finance Seminar (Aalto/Hanken), Baruch College</p>
               <p className="mt-2"><span className="italic text-foreground">Discussions/keynotes (inc. scheduled): </span>HEC Paris Entrepreneurship Workshop, AEA 2027, AFA 2027</p>
             </div>
             <div>
