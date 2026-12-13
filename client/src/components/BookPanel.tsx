@@ -5,20 +5,9 @@ const TITLE = "Opening Private Markets";
 const SUBTITLE = "Alternative Assets and the Individual Investor";
 const DATE = "June 2027";
 
-// Placeholder until the cover image arrives.
-function CoverPlaceholder({ className = "" }: { className?: string }) {
-  return (
-    <div
-      className={`aspect-[2/3] bg-muted border border-border flex items-center justify-center font-mono text-[10px] uppercase tracking-widest text-muted-foreground ${className}`}
-    >
-      Cover
-    </div>
-  );
-}
-
 function Buttons() {
   return (
-    <div className="flex flex-wrap gap-3">
+    <div className="flex flex-wrap justify-center gap-3">
       <a
         href={BOOK_SITE_URL}
         target="_blank"
@@ -39,8 +28,8 @@ function Buttons() {
   );
 }
 
-// Homepage book panel: "New book · date" centered on top, cover on the left,
-// title, subtitle and buttons on the right. Sits under the bio.
+// Homepage book panel: "New book · date", title, subtitle and buttons, centered.
+// Sits under the bio. (Add the cover image here once it arrives.)
 export default function BookPanel() {
   return (
     <section className="py-8 px-6 border-b border-border">
@@ -49,14 +38,11 @@ export default function BookPanel() {
           <p className="text-center font-mono text-xs tracking-widest uppercase text-primary font-bold mb-5">
             New book · {DATE}
           </p>
-          <div className="flex flex-row items-start gap-5">
-            <CoverPlaceholder className="w-20 sm:w-24 shrink-0" />
-            <div className="space-y-1 min-w-0">
-              <h2 className="font-heading text-xl sm:text-2xl font-bold">{TITLE}</h2>
-              <p className="text-muted-foreground">{SUBTITLE}</p>
-              <div className="pt-3">
-                <Buttons />
-              </div>
+          <div className="text-center space-y-1">
+            <h2 className="font-heading text-xl sm:text-2xl font-bold">{TITLE}</h2>
+            <p className="text-muted-foreground">{SUBTITLE}</p>
+            <div className="pt-3">
+              <Buttons />
             </div>
           </div>
         </div>
